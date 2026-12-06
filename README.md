@@ -33,16 +33,3 @@ cargo run
 ```
 
 Atur port di `.env` melalui `SERVER_PORT=3000` (default `8000`).
-
-## Deploy ke Render
-
-1. Push repositori ke GitHub/GitLab.
-2. Buat **Web Service** (atau **Blueprint** menggunakan `render.yaml`) di Render dengan runtime **Docker**.
-3. Isi environment variable wajib di dashboard Render:
-   - `APP_KEY`: hasil dari `cargo run -- key:generate --show` (format `base64:...`)
-   - `APP_URL`: URL publik layanan Render Anda (mis. `https://rolsrar.onrender.com`)
-   - `APP_ENV=production`
-   - `APP_DEBUG=false`
-   - `DB_CONNECTION=sqlite`
-   - `DATABASE_URL=sqlite://storage/app/database.sqlite?mode=rwc&journal_mode=wal&synchronous=normal`
-4. Health check otomatis diarahkan ke `/up`. Gunakan mode **Demo (20 MB)** pada paket gratis Render (RAM 512 MB).

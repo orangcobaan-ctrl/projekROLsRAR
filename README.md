@@ -1,5 +1,10 @@
 # ROlsRAR
 
+Nama	  : Rolland Aditya Prameswara 
+NIM	    : 251011401660
+Kelas	  : 03TPLP028
+Matkul	: Sistem Berkas
+
 Aplikasi web kompresi, inspeksi, dan ekstraksi arsip multi-format berbasis **Laravel Rust** (Inertia + React + TypeScript + Tailwind CSS) dan **OxiArc** (`oxiarc-archive` 0.4.2).
 
 ## Fitur Utama
@@ -33,22 +38,3 @@ cargo run
 ```
 
 Atur port di `.env` melalui `SERVER_PORT=3000` (default `8000`).
-## Deploy ke Vercel Hobby
-
-1. Import repositori GitHub ke Vercel.
-2. Pilih preset framework **Container** agar Vercel menggunakan `Dockerfile` di root repositori.
-3. Isi environment variable di pengaturan proyek Vercel:
-   - `APP_KEY`: hasil dari `cargo run -- key:generate --show` (format `base64:...`)
-   - `APP_URL`: URL publik proyek Vercel.
-   - `APP_ENV=production`
-   - `APP_DEBUG=false`
-   - `PORT=8000`
-   - `DB_CONNECTION=sqlite`
-   - `DATABASE_URL=sqlite://storage/app/database.sqlite?mode=rwc&journal_mode=wal&synchronous=normal`
-   - `SESSION_DRIVER=database`
-   - `CACHE_STORE=database`
-   - `QUEUE_CONNECTION=database`
-   - `LOG_CHANNEL=stderr`
-4. Gunakan mode **Demo (4 MB)**. Vercel Hobby membatasi body request hingga 4.5 MB.
-
-Vercel Container Runtime bersifat serverless: filesystem lokal dan SQLite dapat hilang ketika container berhenti, dan batas penggunaan Hobby berlaku. Deployment ini cocok untuk demo; gunakan database dan storage eksternal jika data harus persisten.

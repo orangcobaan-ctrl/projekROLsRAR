@@ -29,7 +29,7 @@ impl LimitMode {
     // batas maksimal unggahan dalam byte sesuai mode
     pub fn max_upload_bytes(self) -> u64 {
         match self {
-            Self::Demo => 20 * 1024 * 1024,
+            Self::Demo => 4 * 1024 * 1024,
             Self::Half => 2 * 1024 * 1024 * 1024,
             Self::Full => 50 * 1024 * 1024 * 1024,
         }

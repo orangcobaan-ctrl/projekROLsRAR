@@ -66,9 +66,9 @@ const LIMIT_MODES: {
     {
         key: 'demo',
         label: 'Demo',
-        sizeLabel: '20 MB',
-        bytes: 20 * 1024 * 1024,
-        rule: 'Mode Demo (maks 20 MB): Cocok untuk hosting gratis seperti Render (RAM 512 MB). Proses ringan dan aman agar server tidak kehabisan memori.',
+        sizeLabel: '4 MB',
+        bytes: 4 * 1024 * 1024,
+        rule: 'Mode Demo (maks 4 MB): Cocok untuk Vercel Hobby dengan batas request 4.5 MB. Batas ini menyisakan ruang untuk overhead unggahan.',
     },
     {
         key: 'half',

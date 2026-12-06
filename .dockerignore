@@ -1,0 +1,8 @@
+/target
+/node_modules
+/.git
+/.env
+/storage/app/*.sqlite*
+/public/build
+/public/hot
+/bootstrap/ssr

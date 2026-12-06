@@ -1,0 +1,11 @@
+[package]
+name = "arsip-core"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+oxiarc-archive = "0.4.2"
+oxiarc-core = "0.4.2"
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
